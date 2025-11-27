@@ -5,7 +5,6 @@ const chatlog = document.getElementById("chatlog");
 
 // 2. Konfigurasi Gemini API
 
-// Ganti dengan API key punyamu sendiri saat testing
 const GEMINI_API_KEY = "AIzaSyDnfOyPoXUbplsJqm-Y-NWujUHqlmQ-tCg";
 
 const SYSTEM_PROMPT = `
